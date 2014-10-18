@@ -1,4 +1,6 @@
 = E. coli DIC image detection =
 Welcome to the Ecoli DIC image detection wiki!
 
-The code here is written in MATLAB (R2009b) and used some ImageProcessing Toolbox () functions. The code was optimized on a Max OSX system but also tested on Win7 platform. Details of how to use the code are in the main file "dicecolilendetect.m" and the "README.txt" files.
+The code here is written in MATLAB (Mathworks Inc., Natick, MA, USA, ver. R2009b) and used some ImageProcessing Toolbox (Ver. 6.4, R2009b) functions. The code was optimized on a Max OSX system but also tested on Win7 platform. Details of how to use the code are in the main file "dicecolilendetect.m" and the "README.txt" files.
+
+While we are happy to hear back from you, so do post your queries here. If some of you improve on this code, we'd be happy if you could share these improvements with us, either as a branch or as code-snippets.
